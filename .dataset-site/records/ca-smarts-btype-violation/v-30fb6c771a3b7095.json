@@ -1,0 +1,312 @@
+{
+  "artifact_version": "56e62652f16688515308ef65e02fbb24df09c6a5a8fe77544959c5def06ce840",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 843,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "b60acedae962c95e5919040141981ed8704946eb6b8460021a014336beab3247"
+    },
+    "LICENSE.md": {
+      "bytes": 975,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "ac0cc0aa9f8e35c509799bbf3e5cd2302ccd799266b5de64a636065d5735630d"
+    },
+    "README.md": {
+      "bytes": 4573,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/README.md",
+      "hf_path": "README.md",
+      "sha256": "474ffe8c06bf9ef69d2df51c6329a322a1f3f08305f034ceb12bdd31393bc83c"
+    },
+    "SOURCES.json": {
+      "bytes": 1553,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "989f043ce98616768f76fb0389e6a9096b1ac6dceef369da8a56f1bf5b0dd89e"
+    },
+    "evaluation.json": {
+      "bytes": 3598,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "10097bd3353f5cd59ecf82a01fd8b3266e1c5215dcfa9ec6ba2e9c72027d8650"
+    },
+    "extract__meta.json": {
+      "bytes": 1404,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "7aea44ee56fd21d758f61413048d8c71f81128b30182bc304876466ffbb9e534"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 555328,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "ea7ae41bbca902016731a5036c4fc0e0983de2ce73c8dbe4c1216c7912071cd6"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 545078,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "45b67587c47cb3c5a1684e386b0e2361c67642d94a668120b076b4dbc036e09a"
+    },
+    "extract__public__train.csv": {
+      "bytes": 1216557,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "e819ebf66b5649a81cb89c6acd6782acaf03ce02521b51406a63c210f6b48b51"
+    },
+    "extract__quality.json": {
+      "bytes": 17741,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "2e58910a7c7ffb4e9bb7554b41db1ad0db764ae0a14ed47d9dbdd617a67bbb79"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 16559,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "ffb262408662cf95d1a25d0ad8e31ebd4c56d8154de577a7d4e1b5350d8cb0ef"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 16435,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "43803c5d3bad21f38ca8a28b15e956492711a5daa630edf387c019339d42baed"
+    },
+    "reproduction__construction.json": {
+      "bytes": 18580,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "2342991670c51cf3a7fa821f02c811286777d23a4b1401fb3211abcc91eef266"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 15902,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "e7ce43466acb54100b1f0d615dcfa0ee5c7c8c9e18f9afa5d7c2538d2bdb8db7"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 5337,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "14ba00cc2393a1403149178f14179d1403ef626f1a990edb3a8224a1884b0972"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 15850613,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "4dc7f9817b91507a85401edbdaa3c4878584f96bd1bde2d9dd60fbde47d508a6"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/download/v-30fb6c771a3b7095/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5196171645189479,
+      "Validation calendar_identity brier": 0.15006706531292396,
+      "Validation full_model auc": 0.5992104518209456,
+      "Validation full_model brier": 0.1528334644600546,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.15010253747696015
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "ca-smarts-btype-violation",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "California State Water Resources Control Board",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-ca-smarts-btype-violation",
+  "hf_repository": "earino/factory-ca-smarts-btype-violation",
+  "licenses": {
+    "attribution": "California State Water Resources Control Board",
+    "citation": "California State Water Resources Control Board. (2019). Stormwater - Regulatory (including Enforcement Actions) Information and Water Quality Results. publish.data.ca.gov",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Other (Public Domain)"
+  },
+  "limitations": [
+    "Current-vintage 2026-11-30 snapshot; the first B Type inspection in this snapshot is not guaranteed to be the site's first-ever inspection, and reporting coverage changes over time.",
+    "Inspection-to-violation linkage relies on the documented VIOLATION_SOURCE_ID field, not an enforced foreign key; some links may be missing, stale or mismatched.",
+    "The label counts any inspection-sourced violation, including alleged violations later dismissed; it is not a severity measure.",
+    "The source contains invalid dates and 'NA' strings; construction must coerce dates and filter to plausible ranges.",
+    "California-only source; results do not generalize to other states or national stormwater programs.",
+    "The public-domain/no-restriction designation is the publisher's catalog and rights statement; no separate legal opinion or worldwide dedication is asserted.",
+    "The first-per-site restriction discards repeat inspections; results apply only to the first recorded B Type inspection of Construction or Industrial sites.",
+    "Inspection targeting is not random, so predictive associations should not be interpreted causally.",
+    "Current 2026-11-30 snapshot; the first B Type inspection in this snapshot is not guaranteed to be the site first-ever inspection, and reporting coverage changes over time.",
+    "Inspection-to-violation linkage relies on the documented VIOLATION_SOURCE_ID field, not an enforced foreign key; missing or mismatched links can make outcomes uncertain.",
+    "The source contains invalid dates and NA strings; construction coerces dates, filters to the declared range and fails on unusable selected join keys rather than labeling them negative.",
+    "The first-per-site restriction discards repeat inspections; results apply only to the first recorded Construction/Industrial B Type inspection.",
+    "Site attributes can be missing; missing categorical and numeric values are preserved as empty rather than imputed as zero.",
+    "Historical pre-inspection availability of permit, site and scheduling attributes is assumed, not verified by a full-row availability ledger.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "At the start of a Construction or Industrial site's first recorded B Type stormwater compliance inspection, will that inspection record at least one violation?",
+      "Population: Sites in the 2026-11-30 SMARTS inspections snapshot with PERMIT_TYPE in Construction or Industrial, a B Type compliance inspection dated 1992-01-01 through 2026-11-30, a non-empty WDID, and no earlier Construction/Industrial B Type compliance inspection in the same snapshot; one row per WDID using the earliest such inspection. The selected inspection must have a usable INSPECTION_ID for target linkage; otherwise construction fails rather than assigning a negative label.",
+      "Target: 1 if the SMARTS Violations table contains at least one row with VIOLATION_SOURCE = 'Inspection' and VIOLATION_SOURCE_ID equal to the inspection's INSPECTION_ID; 0 otherwise. The label is constructed from the separate violations table; COUNT_OF_VIOLATIONS, GENERAL_NOTES and other post-inspection fields are excluded from features.",
+      "Prediction time: Immediately before the first recorded Construction/Industrial B Type compliance inspection for the site, using permit/application, site and scheduling attributes recorded for that inspection. This is a retrospective event-record prediction time; historical feature availability is not independently verified.",
+      "Splits: Fixed chronological boundaries by INSPECTION_DATE: train 1992-01-01 through 2014-12-31; eval 2015-01-01 through 2020-12-31; holdout 2021-01-01 through 2026-11-30. No embargo because each site appears once and every feature is pre-inspection; labels are same-visit outcomes.",
+      "Outcome horizon: Same inspection event: violations discovered during the site visit and recorded in the inspection report after the visit.",
+      "Inputs: permit_type: Stormwater permit type, restricted to Construction or Industrial.; regional_board: Regional Water Board office with primary regulatory responsibility for the site.; place_county: California county of the regulated site.; place_city: City of the regulated site.; place_zip: Five-digit ZIP code of the regulated site; leading zeros are preserved as text.; place_total_size: Reported site area in the unit given by place_total_size_unit; missing remains missing and is never set to zero.; place_total_size_unit: Unit for reported site area, expected Acres or SqFt.; inspector_type: Inspector category: Regional Board, Third Party or State Board as recorded.; inspection_month: Calendar month number from 1 through 12 derived from inspection_date; year is not included as a feature."
+    ],
+    "title": "Ca Smarts Btype Violation"
+  },
+  "publication_commits": {
+    "github": "db84605da91a6ef2f3b6cca36ff57e17c7065a67",
+    "huggingface": "0e975bd51d6714c7404dbcf820b2338f75f8250f"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "e70cec63534a10e6add72111fe7bafa3fc84e5f223165e71ad900efa5d8a2915",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-30fb6c771a3b7095",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "California State Water Resources Control Board",
+    "url": "https://data.ca.gov/@california-state-water-resources-control-board/stormwater-regulatory-including-enforcement-actions-information-and-water-quality-results/r/33047e47-7d44-46aa-9e0f-1a0f1b0cad66"
+  },
+  "splits": {
+    "eval": {
+      "rows": 5792
+    },
+    "holdout": {
+      "rows": 5898
+    },
+    "train": {
+      "rows": 13742
+    }
+  },
+  "summary": "At the start of a Construction or Industrial site's first recorded B Type stormwater compliance inspection, will that inspection record at least one violation?",
+  "task_type": "binary-classification",
+  "title": "Ca Smarts Btype Violation",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-ca-smarts-btype-violation",
+    "github_release": "https://github.com/earino/factory-ca-smarts-btype-violation/releases/tag/v-30fb6c771a3b7095",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-ca-smarts-btype-violation",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-ca-smarts-btype-violation/tree/v-30fb6c771a3b7095",
+    "version": "https://earino.github.io/factory-ca-smarts-btype-violation/versions/v-30fb6c771a3b7095/",
+    "website": "https://earino.github.io/factory-ca-smarts-btype-violation/"
+  }
+}
