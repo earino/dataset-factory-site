@@ -1,0 +1,321 @@
+{
+  "artifact_version": "193b26d187367d770d7ade96be728b59b5dd858199aaa038678667f458849095",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 759,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "9324eaf7c06d2cde41f3acf48694ddf801f69c073d43d4b873afb1289a227e7e"
+    },
+    "LICENSE.md": {
+      "bytes": 983,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "eec4c2303ef78ac50f2c0b80a9f48cb9297bad545fd74a1d46be8fa9f2c8ccf4"
+    },
+    "README.md": {
+      "bytes": 7205,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/README.md",
+      "hf_path": "README.md",
+      "sha256": "9ee62f04e8d08459686b792c96decda91943867ccb064fe42102e38a2245bb55"
+    },
+    "SOURCES.json": {
+      "bytes": 15223,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "ae1aedad121d855fd9450d2f1864ab62c0ad03c98c920b598b7c06a2cc6618a7"
+    },
+    "evaluation.json": {
+      "bytes": 2288,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "f8dfe2fe27aa9c3d05afd5ac662cca5b3d0840f9759e25c499aad6cbf30a419b"
+    },
+    "extract__meta.json": {
+      "bytes": 1508,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "d50a51f83635c504267ab6f84e79e45bd9fe4e7addbd4c8405e57646977240e6"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 4477462,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "93939e093f6719b348d684865b94bccd69a974450dbdc1136593b9f92929e808"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 3335148,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "dd9e99b586beafe60f36b21f5d5bbb482f045c821b51dcbabe6d73ef24d9c214"
+    },
+    "extract__public__train.csv": {
+      "bytes": 6044770,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "3791015bb5d2ad99647e008ee0a8ccf2d7fd797e7430d1a0a64f75ac4174b1a8"
+    },
+    "extract__quality.json": {
+      "bytes": 34991,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "f099e498c74ecc6ed7e5fc47aadba8e7e9aacb15793768bbabfbee636e422870"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 18379,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "c82933b70966623de8f37f7770b1d69eb31d1bdf0c73957d242a07c0e3578a7e"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 37096,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "57db3a26129d7d6e8680ac116f1d7a59b83c99ff056b64a257f006a51456828d"
+    },
+    "reproduction__construction.json": {
+      "bytes": 39084,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "163b554ee163ebd12df9d5f08729b778cdd8fef6c942336cc3dcf92c5b6ee298"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 19041,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "8f61a87ed3bd140a7e4278475dbf48993b00588b3333fa1fbbc911e2750d2b5d"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 17747,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "f85538c7bc6b683ab408cd86b6dbcd5c5122b8b7e4a9d5cd8094ac3cbc872b36"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 9182023,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "bf74b214806d8aa0649cba8b0c0d63784f33b8a631f5c354615f957f572e2b1b"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/download/v-e3ef392382fe39e1/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5192757817290804,
+      "Validation calendar_identity brier": 0.19180093820400174,
+      "Validation full_model auc": 0.7669642949155471,
+      "Validation full_model brier": 0.1312615011663103,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.14533504883229198
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "sf-pavement-treatment-4y",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "San Francisco Public Works (DataSF)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-sf-pavement-treatment-4y",
+  "hf_repository": "earino/factory-sf-pavement-treatment-4y",
+  "licenses": {
+    "attribution": "San Francisco Public Works, DataSF",
+    "citation": "San Francisco Public Works, Streets Data - Historical Pavement Condition Index (PCI) Scores, DataSF, https://data.sf.gov/d/78va-8dhi (accessed 2026-11-30).",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Open Data Commons Public Domain Dedication and License (PDDL) v1.0"
+  },
+  "limitations": [
+    "Current-vintage retrospective extract from a continuously updated historical file; dates and scores may have been revised after the original survey and do not prove historical operational availability.",
+    "The label is an administrative treatment decision shaped by budget, project bundling, and policy, not a purely physical deterioration outcome.",
+    "Treatment records may represent multi-segment projects, inducing correlation across segment rows; one row per CNN reduces but does not eliminate this.",
+    "Coverage is limited to San Francisco street segments; no national or territorial generalization.",
+    "The file contains duplicate rows, case-variant street names, and point/intersection records; construction must dedupe and filter to non-null Line geometry.",
+    "Four-year labels are right-censored for decision surveys near the end of the file; decision dates after 2021-12-31 are excluded.",
+    "No pavement structure, traffic-loading, construction-history, or cost fields are available, limiting feature richness.",
+    "PDDL 1.0 covers the publisher's rights only; third-party rights are not cleared. DataSF terms disclaim warranties and defer to dataset-specific terms.",
+    "The publisher provides no suggested citation; the citation shown is a standard source citation.",
+    "No full-row availability ledger exists; training label timing is unverified, so no historical forecasting protocol is claimed.",
+    "Access is declared isolated_rows to mean independent per-row scoring from each row's own prediction-time feature vector, not entity isolation. The retained run has 12,918 of 12,939 segment numbers appearing at different survey dates in more than one split, and 2,812 Treatment events are positive labels in more than one split, so split metrics are not independent and effective sample size is below the row count.",
+    "The label is an administrative treatment decision shaped by budget, project bundling and policy, not a purely physical deterioration outcome.",
+    "The construction unit is the segment survey, not the segment: about 110,626 rows for 12,939 segment numbers, roughly 8.5 rows per segment, so rows are correlated within segment; Treatment records may also represent multi-segment projects.",
+    "The file contains duplicate rows, case-variant street names and point or intersection records; construction dedupes exact records, resolves repeated segment-date pairs deterministically, and excludes decision rows whose geometry does not parse as a segment line.",
+    "Four-year outcome windows are right-censored near the end of the source vintage; decision rows with no observed treatment whose window extends past the latest dated Survey or Treatment record are excluded rather than labeled 0, so scored rows skew toward earlier decision dates inside each split.",
+    "The latest dated event in the current file is used as a recording-completeness proxy; the publisher does not document it, so a treatment recorded later but dated earlier than that frontier cannot be detected.",
+    "The publisher documents pci_change_date as the date the condition score was last updated; construction uses it as both the decision survey date and the Treatment event date, so boundary cases near the four-year horizon may be classified differently than a true physical-event date would give.",
+    "The historical resource describes the event type only generically; the full curb-to-curb resurfacing reading follows the publisher's current pavement dataset dictionary rather than the historical page, and that definition is an interpretation of an administrative event code.",
+    "No pavement structure, traffic-loading, construction-history or cost fields are available, limiting feature richness.",
+    "PDDL 1.0 covers the publisher rights only; third-party rights are not cleared. DataSF terms disclaim warranties and defer to dataset-specific terms.",
+    "No separate missing-indicator column is declared for years_since_last_treatment or prior_pci_score; missing prior history remains null rather than zero.",
+    "Prior-treatment features for eval and holdout rows are restricted to Treatment records dated before the training window end 2016-01-01. This prevents scored labels from entering features but makes those features stale relative to the row date.",
+    "Discovery-phase metadata estimated one row per segment and 10,000-19,000 rows; the measured unit is one row per segment survey, about 110,626 rows for 12,939 segment numbers, so the one-row-per-segment and independence claims are superseded and not used.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a San Francisco street segment receive a full curb-to-curb resurfacing treatment within four years of its pavement condition survey?",
+      "Population: San Francisco street segments with a parseable Line geometry and a valid Survey record carrying a pavement condition score from 0 to 100 dated on or after 2010-01-01 and on or before 2021-12-31. Each usable decision survey contributes one row identified by the segment number joined to the survey date, so a segment with several usable surveys in the window contributes several rows at distinct dates and may appear in more than one split. The construction unit is the segment survey, not the segment: the retained run produced 110,626 rows for 12,939 distinct segment numbers, about 8.5 rows per segment, so rows are correlated within segment and the effective sample size is below the row count. Point and intersection records without a parseable LineString are excluded, as are records without a valid 0-100 condition score. Decision rows with no observed treatment whose four-year outcome window ends after the latest dated Survey or Treatment record in the current source vintage are excluded because the outcome is unobserved rather than negative; decision rows with an observed treatment are retained even when the window extends past that frontier. Because the four-year label horizon exceeds the gaps between split windows and there is no embargo, the same Treatment event can label rows in adjacent splits.",
+      "Target: treated_4y = 1 if the segment's CNN has any Treatment record (Treatment_or_Survey = 'Treatment') with PCI_Change_Date strictly after the decision survey date and no later than 4 years (1,461 days) after it; otherwise 0.",
+      "Prediction time: The date of the segment pavement condition survey that opens the row, after that survey score and Line geometry are recorded; shipped as survey_date. Current-survey fields come from that survey record; segment Survey history uses only Survey records dated strictly before that survey date; Treatment history for train rows uses Treatment records strictly before the survey date, and for eval and holdout rows only Treatment records dated before the training window end 2016-01-01, so no scored labels enter the features.",
+      "Splits: Fixed chronological boundaries by decision survey date: train through 2015-12-31; eval 2016-01-01 through 2018-12-31; holdout 2019-01-01 through 2021-12-31. No embargo; each CNN appears in exactly one split, so no segment is shared across splits.",
+      "Outcome horizon: 4 years after the decision survey date.",
+      "Inputs: pci_score: Current pavement condition index score on the 0-100 scale recorded by the decision survey.; survey_year: Calendar year of the decision survey.; survey_month: Calendar month of the decision survey.; functional_class: Street functional class recorded on the decision survey.; street_accepted_for_maintenance: Whether Public Works has accepted the street for maintenance, normalized to Yes or No.; latitude: Latitude of the first Line coordinate of the decision survey segment.; longitude: Longitude of the first Line coordinate of the decision survey segment.; segment_length_m: Approximate segment length in meters computed from the Line geometry with a haversine sum.; prior_survey_count: Number of Survey records for the same segment dated strictly before the decision survey.; prior_pci_score: PCI score from the most recent prior Survey record for the same segment; null when no prior Survey exists.; years_since_prior_survey: Years between the most recent prior Survey and the decision survey; null when no prior Survey exists.; pci_change_from_prior: Current PCI minus the most recent prior Survey PCI; null when either value is missing.; prior_treatment_count: Number of Treatment records for the same segment dated strictly before the decision survey. For eval and holdout rows the count is restricted to Treatment records dated before 2016-01-01, the training window end.; years_since_last_treatment: Years between the most recent eligible prior Treatment and the decision survey. For eval and holdout rows the most recent eligible Treatment is restricted to records dated before 2016-01-01. Null when no eligible prior Treatment exists."
+    ],
+    "title": "Sf Pavement Treatment 4Y"
+  },
+  "publication_commits": {
+    "github": "a6ed67cd4fb6f181f32ef934028407fe5071d850",
+    "huggingface": "f49ff7111fb86c4b7add403d1ba1fb08769f05ab"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "e359bc0e6ca8bbbabce15668cfde0f6419149ebcba1a88de9eab76cb9e932df6",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-e3ef392382fe39e1",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "San Francisco Public Works (DataSF)",
+    "url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data"
+  },
+  "splits": {
+    "eval": {
+      "rows": 26625
+    },
+    "holdout": {
+      "rows": 35668
+    },
+    "train": {
+      "rows": 48333
+    }
+  },
+  "summary": "Will a San Francisco street segment receive a full curb-to-curb resurfacing treatment within four years of its pavement condition survey?",
+  "task_type": "binary-classification",
+  "title": "Sf Pavement Treatment 4Y",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-sf-pavement-treatment-4y",
+    "github_release": "https://github.com/earino/factory-sf-pavement-treatment-4y/releases/tag/v-e3ef392382fe39e1",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-sf-pavement-treatment-4y",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-sf-pavement-treatment-4y/tree/v-e3ef392382fe39e1",
+    "version": "https://earino.github.io/factory-sf-pavement-treatment-4y/versions/v-e3ef392382fe39e1/",
+    "website": "https://earino.github.io/factory-sf-pavement-treatment-4y/"
+  }
+}
