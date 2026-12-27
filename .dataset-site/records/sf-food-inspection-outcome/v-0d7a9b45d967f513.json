@@ -1,0 +1,317 @@
+{
+  "artifact_version": "89a2abba3d92a958200041648d51b5b80f61fd9b9ae780ac86f39b8ce9dffb1c",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 626,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "cc90938c1c5458cfcc2e6a3b57ee7268ccd51e96942ed2aa122fca2e799a9599"
+    },
+    "LICENSE.md": {
+      "bytes": 912,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "c7b0921d9f3b990397265184701e5485a1a69470f9a602f07c803c807abbcb49"
+    },
+    "README.md": {
+      "bytes": 5036,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/README.md",
+      "hf_path": "README.md",
+      "sha256": "7c2b6cdedd598ccc0473bcf97c26d16d992cdd4c6aae9057074b0b065deb826d"
+    },
+    "SOURCES.json": {
+      "bytes": 891,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "f5f92e3c72ea84df7d2bfa1e8b76c54adbcf92ba960dba1c880bd9de49a9d51b"
+    },
+    "evaluation.json": {
+      "bytes": 2028,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "29fe65796a8f9c361883d8190753272081197787c57887593d9748d9376bc1f3"
+    },
+    "extract__meta.json": {
+      "bytes": 1618,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "e48c819a6214f88eb829fab47a0e41e96e0437ab1c60a9d38b3b31ab1f252285"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 178261,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "cf305fd1bd4f5b89d527c271b8e76ef128a80fc4e1794582aec41c696b069031"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 311432,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "9b495d7a3e2ccba6c019a342fec1c0096c62704ef4b72ccc997624af3fdd8541"
+    },
+    "extract__public__train.csv": {
+      "bytes": 362677,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "1e9f92ea6740ce0498d36faceef52c1a7fec1ad17b72a4c210ba85388678310d"
+    },
+    "extract__quality.json": {
+      "bytes": 20492,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "e34994136857319ec9000ebc078697be1c9b4b0e64e6f7eeb5643160f40dbdb5"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17203,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "47f29a8656a4de17922a524e9b54dde41c8d73139146e7173eddf125389548b9"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 21751,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "301431bf9d30ad1bad199f08b6f72fa028928dc64f3594cf5125695e3057a5bf"
+    },
+    "reproduction__construction.json": {
+      "bytes": 22918,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "165868d3ed571172f827a001dbdeb4eef4be3fd543d38fd83cc2b8b1518d10d2"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "9e11f307286f94a628469dfa8f1ab7f178e39ab18d160551f85d4c681b5ad9e7"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 20978,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "3035ebacd31314d2cfe27d2b10f85ab7dc0aa19eed005da63799ff1aef175c2f"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 6455,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "25e9b47df8b30f5311c7a1f0e14c016cad6e32a7202cbf681db1914c371386bb"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 1166370,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "73d0472feaa2aee0ee22681bb77844831e3ed419556e0e8660c7642c770293f9"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/download/v-0d7a9b45d967f513/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5175513595466886,
+      "Validation calendar_identity brier": 0.10806977341806163,
+      "Validation full_model auc": 0.6395812967113335,
+      "Validation full_model brier": 0.09043206733339533,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.09469608135903747,
+      "Validation persistence auc": 0.5699183465196421,
+      "Validation persistence brier": 0.12632116068743154
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "sf-food-inspection-outcome",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "City and County of San Francisco, Department of Public Health (published via DataSF)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-sf-food-inspection-outcome",
+  "hf_repository": "earino/factory-sf-food-inspection-outcome",
+  "licenses": {
+    "attribution": "No attribution required by PDDL 1.0; preserve the portal credit 'Public Health' (City and County of San Francisco).",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Open Data Commons Public Domain Dedication and License (PDDL) v1.0"
+  },
+  "limitations": [
+    "The portal labels each row a health inspection and outcome, but 49,562 rows collapse to 16,915 inspection_ids; the file is violation-level and must be deduplicated.",
+    "facility_status contains typo variants; normalize them before defining the label.",
+    "Facility identity is name+address; spelling changes can split one facility, and common chain names can merge distinct sites. This vintage has no documented facility ID field.",
+    "Routine and reinspection/followup visits can share the same inspection_id and date; filtering to inspection_type == 'routine' avoids mixing them, but any same-day routine/reinspection pair is represented only by its routine record.",
+    "Inspections are repeated within facilities, so chronological splits do not guarantee facility independence; residual serial correlation is possible.",
+    "2020 inspections are COVID-disrupted, creating distribution shift in the training period.",
+    "Latitude and longitude are missing for many rows, so location features have substantial missingness.",
+    "The 2020-2023 file lacks permit/facility type, limiting feature richness relative to the 2024-present schema.",
+    "The label is a same-visit outcome, not a multi-year forecast.",
+    "PDDL is a public-domain dedication but does not grant trademark or patent rights; business names remain third-party marks.",
+    "This is retrospective research on a frozen file; it does not establish that these fields were operationally available in real time beyond the published update process.",
+    "Current DataSF historical snapshot; no full-row availability ledger, so training label timing is unverified and the use is retrospective research, not a historical real-time forecasting claim.",
+    "Facility identity is normalized name plus address; spelling changes can split one facility and common chain names can merge distinct sites.",
+    "Routine and reinspection or followup visits can share an inspection_id; filtering to routine avoids mixing, but same-day routine and reinspection pairs are represented only by the routine record.",
+    "Latitude and longitude are missing for many rows; missing values are left missing and are not filled with zero.",
+    "Eval and holdout label-derived prior-history features use training-window labels only; this is conservative and may understate recent facility history.",
+    "Unknown or other facility_status values are excluded, never converted to negative labels.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a routine food-safety inspection of a San Francisco food facility end in a Conditional Pass or Closure rather than a Pass?",
+      "Population: Routine inspections of San Francisco food facilities dated 2020-01-01 through 2023-12-31 with a non-null facility_status mapping to PASS or a documented positive typo variant or CLOSURE, and with usable name plus address; one row per inspection_id. Non-routine visit types and unknown or other statuses are excluded, never labeled negative. Label-derived prior-history features for eval and holdout use training-window labels only.",
+      "Target: Binary: 1 if the inspection's final facility_status normalizes to CONDITIONAL PASS or CLOSURE (including the documented typo variants CONDITIIONAL PASS, CONDITIONA PASS, and CONDITONAL PASS), 0 if PASS; routine inspections with any other or missing status are excluded.",
+      "Prediction time: At the start of the scheduled routine inspection (the inspection date), before the inspector enters. Features use the facility permit and location record, the scheduled date, and prior routine inspections. Label-derived prior features for eval and holdout use only training-window labels whose outcomes closed before the scored row; current-visit violations and final status are not used.",
+      "Splits: Fixed chronological boundaries: train 2020-01-01 through 2021-12-31; eval 2022-01-15 through 2022-12-31; holdout 2023-01-15 through 2023-12-31. Embargo: drop 2022-01-01 through 2022-01-14 and 2023-01-01 through 2023-01-14, creating a 14-day gap at each boundary. No shuffling or random split. Approximate pre-embargo counts: train 5,506 routine inspections and 459 positives; eval 4,660 and 488; holdout 2,695 and 276.",
+      "Outcome horizon: The same scheduled inspection visit; the final facility status is recorded at the end of that visit.",
+      "Inputs: postal_code: ZIP code of the facility from the permit/location record.; latitude: WGS84 latitude of the facility.; longitude: WGS84 longitude of the facility.; inspection_month: Calendar month (1 through 12) of the scheduled routine inspection date.; inspection_day_of_week: Day of week of the scheduled routine inspection date, encoded Monday equal to 0 through Sunday equal to 6.; facility_name_frequency: Number of strictly earlier routine inspections with the same normalized facility name (case and whitespace normalized), a rough chain or multi-site indicator.; prior_inspection_count: Number of strictly earlier routine inspections with the same facility key (normalized name plus address).; prior_positive_count: Number of strictly earlier routine inspections of the same facility key with a positive outcome among labels available under the causal rule.; prior_positive_rate: prior_positive_count divided by the number of prior inspections with labels available under the causal rule; 0 when that labeled denominator is zero. This is a causal training-label rate, not a rate over scored rows.; days_since_last_inspection: Days between the current inspection date and the most recent strictly earlier routine inspection date for the same facility key; missing when none.; last_prior_status_positive: 1 if the most recent prior routine inspection with an allowed label ended in Conditional Pass, documented typo variant, or Closure; 0 if it passed; missing when no allowed prior label exists.; prior_closure_count: Number of strictly earlier routine inspections of the same facility key with a Closure outcome among labels available under the causal rule.; cold_start: 1 when there is no strictly earlier routine inspection for the facility key; 0 otherwise."
+    ],
+    "title": "Sf Food Inspection Outcome"
+  },
+  "publication_commits": {
+    "github": "570b9c5cfc13aaf9fe2c916ac1cb628e681aa523",
+    "huggingface": "59d3ee4b32cb1757a55eaa3de0bdcc23a451a2d7"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "66d24d8ec10b0b0427fd4807f4ab792f2c769e7c952f9ee3db58bce79a99f34d",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-0d7a9b45d967f513",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "City and County of San Francisco, Department of Public Health (published via DataSF)",
+    "url": "https://data.sf.gov/Health-and-Social-Services/Health-Inspections-2020-2023-/5tti-66ds"
+  },
+  "splits": {
+    "eval": {
+      "rows": 4501
+    },
+    "holdout": {
+      "rows": 2571
+    },
+    "train": {
+      "rows": 5498
+    }
+  },
+  "summary": "Will a routine food-safety inspection of a San Francisco food facility end in a Conditional Pass or Closure rather than a Pass?",
+  "task_type": "binary-classification",
+  "title": "Sf Food Inspection Outcome",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-sf-food-inspection-outcome",
+    "github_release": "https://github.com/earino/factory-sf-food-inspection-outcome/releases/tag/v-0d7a9b45d967f513",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-sf-food-inspection-outcome",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-sf-food-inspection-outcome/tree/v-0d7a9b45d967f513",
+    "version": "https://earino.github.io/factory-sf-food-inspection-outcome/versions/v-0d7a9b45d967f513/",
+    "website": "https://earino.github.io/factory-sf-food-inspection-outcome/"
+  }
+}
