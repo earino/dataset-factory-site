@@ -1,0 +1,320 @@
+{
+  "artifact_version": "c2f74e77ec6ca29b6bca09da604273dbaeba02f535db6974906792ffc100a114",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 780,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "e659ee6b6d869de0e1324e6fb9c4d05e231329f14c8ab8b7a4389186480a64f0"
+    },
+    "LICENSE.md": {
+      "bytes": 821,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "7095fd69376b51260a6050e95579d826d974cc818cc67854798b05ed2b90dde8"
+    },
+    "README.md": {
+      "bytes": 5516,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/README.md",
+      "hf_path": "README.md",
+      "sha256": "011a8da671d9dbab3decb58999ed519b0f49ec2dd00b84ce98a3277e0b2ef163"
+    },
+    "SOURCES.json": {
+      "bytes": 1102,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "92ddc35b7f829c4c171f2301f628c1ac758782d411a89ce0ab29418035101929"
+    },
+    "evaluation.json": {
+      "bytes": 5311,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "9a1da63ad544be52064ad4a6270f2cc4527416c9455d089bd6a3b3b920c605ac"
+    },
+    "extract__meta.json": {
+      "bytes": 1413,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "75fbdb0b504393aaa3d9db0eb095bba270a6bd69c133b023bd62195fe39944e9"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 90674,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "3bae4911a95342343d549039ff072638874901a37d7a10882f37e6e3e06c9287"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 90645,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "f010db3f541464912258538c2a7166c05f8f0171f7edc1b5fe2ae93f7d2f58af"
+    },
+    "extract__public__train.csv": {
+      "bytes": 403264,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "e9a8f479e37fb17f6a63361fc1a6783fc2fccabe9487524b60a8e69ded41b150"
+    },
+    "extract__quality.json": {
+      "bytes": 25076,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "d65a48fe4fabf68ac30d3c4725f0807328f30fcdb7d58b976af92930c8d6a84b"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 21370,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "c21f43091a07dad0d670c4b0e93bc2738e534291f0e03d47ca3857d723e1eb12"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 16077,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "5bfcdfce6aee20bafec9eeb34586deb8f70bd4624908e54ee9a106e58e838bf1"
+    },
+    "reproduction__construction.json": {
+      "bytes": 22817,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "6c39bcc6a71374ccb49a578f46f1588a3fec16e0fa36d3c5aad5b2c1c670ea59"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 14734,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "14d486b62abec645427c19b479b787964d74221a29c80738667beb6bb104de8d"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 11816,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "fb38c40a7648545a5b0fde7023a579e57bf68817aed87467a25fbd2621b4e397"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 13196709,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "6c4c45e2ca53e1bbd085cc5e76d466132f401c1000d71bc56a8c16c572394c5d"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/download/v-dddf1f435981e3dc/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.49077837195484253,
+      "Validation calendar_identity brier": 0.23364858610097575,
+      "Validation full_model auc": 0.9309982174688057,
+      "Validation full_model brier": 0.0955100413068153,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.2429710331853098
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "calwatrs-water-right-application-failure",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "California State Water Resources Control Board",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-calwatrs-water-right-application-failure",
+  "hf_repository": "earino/factory-calwatrs-water-right-application-failure",
+  "licenses": {
+    "attribution": "California State Water Resources Control Board, CalWATRS Water Rights Geospatial Data",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Creative Commons Attribution (CC BY)"
+  },
+  "limitations": [
+    "Only applications with at least one mapped geospatial relationship are included; applications without a mapped feature are excluded, so the population is not all CalWATRS applications.",
+    "The dataset is a current snapshot (2026-12-14); APP_STATUS may reflect later administrative actions, and application attributes may have been updated after filing.",
+    "Cancelled combines applicant withdrawal and administrative cancellation; the dataset does not distinguish them.",
+    "Beneficial-use fields (WR_APP_CLAIM_BENEFICIALPURPOSESOFUSE, GR_PURPOSE_OF_USE) were excluded because the dictionary describes them as 'Authorized, requested, or claimed' and they may reflect post-decision authorized uses for approved applications.",
+    "WR_APP_FACEVALUE and POLY_MAXFLOWRATE were excluded because they can reflect approved or authorized amounts rather than filing-time requests.",
+    "The geospatial dataset contains no participant names; the separate Participants dataset, which includes personal names and addresses, was not used.",
+    "Water-right outcomes depend on unobserved factors such as protests, water availability, and policy changes.",
+    "The portal labels the dataset 'No restrictions on public use' while also designating it Creative Commons Attribution; CC BY attribution is provided and treated as controlling.",
+    "Retrospective snapshot; it does not establish historical operational availability.",
+    "Current-snapshot retrospective extract; historical filing-time availability of features and labels is not ledgered.",
+    "Cohort requires a terminal status by the snapshot, so Active and Submitted - Pending Acceptance applications are excluded; this is outcome-dependent selection.",
+    "Only applications with at least one mapped geospatial relationship row are present; applications without a mapped feature are excluded.",
+    "Cancelled combines applicant withdrawal and administrative cancellation.",
+    "DIVERSION_IN_FASS, DIVERSION_IN_WILDANDSCENIC, and POLY_SOURCE were removed from the shipped feature set after prior review found outcome-aligned missingness and no publisher evidence of intake-time population; this does not change the population, target, or fixed splits.",
+    "Multi-valued geospatial fields are sorted pipe-joined; latitude and longitude use the first nonempty nonzero source-order value; no imputation.",
+    "Numeric zero latitude or longitude is treated as the publisher missing sentinel; applications with only 0,0 coordinate rows have empty coordinates.",
+    "The beneficial-use fields WR_APP_CLAIM_BENEFICIALPURPOSESOFUSE and GR_PURPOSE_OF_USE are excluded as post-hoc or authorized-use fields; no INSTREAMFLOW feature is shipped.",
+    "POLY_DELTA_ACP is documented as a Delta ACP OpenET flag, so DIVERSION_IN_DELTA is a loose proxy for Delta location.",
+    "Missing values are left empty, not zero.",
+    "No persistence score column is available for a reference model.",
+    "Water-right outcomes depend on unobserved protests, water availability, and policy changes.",
+    "The geospatial extract contains no participant names; the separate Participants dataset was not used.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a new California water-right application be cancelled or rejected rather than approved?",
+      "Population: Applications with a non-null APP_IDENTIFICATION_NUMBER, a valid APP_APPLIED_DATE from 1990-01-01 through 2015-12-31, at least one geospatial relationship row, and a terminal APP_STATUS in Approved, Cancelled, or Rejected; one row per application after deterministic dedupe. Active and Submitted - Pending Acceptance are excluded and counted.",
+      "Target: 1 if APP_STATUS is Cancelled or Rejected; 0 if Approved. Exclude Active and Submitted - Pending Acceptance; one row per application.",
+      "Prediction time: At the application filing date APP_APPLIED_DATE, before acceptance or any decision; features are application-side or mapped location attributes from a current snapshot, with historical availability assumed. Claim flags and POLY_SOURCE are not used because prior review found outcome-aligned missingness without evidence of intake-time population.",
+      "Splits: Fixed chronological boundaries by APP_APPLIED_DATE: train 1990-01-01 to 2000-12-31 (2,973 applications; 464 cancelled/rejected), eval 2001-01-01 to 2010-12-31 (623; 198), holdout 2011-01-01 to 2015-12-31 (630; 203). No random shuffling; no application crosses splits.",
+      "Outcome horizon: Terminal application status observed by the 2026-12-14 dataset snapshot; the 2011-2015 holdout has at least about 11 years of follow-up.",
+      "Inputs: WR_APP_CLAIM_TYPE: Type of water-right claim or application recorded with the application, for example Appropriative, Riparian, or Registration.; WR_APP_SUBTYPE: Application subtype recorded with the application, for example Registration Domestic or Stockpond.; DIVERSION_IN_DELTA: Derived from POLY_DELTA_ACP; raw values are pipe-joined across mapped rows. The publisher flag is a Delta ACP OpenET indicator, so this is a loose proxy for a Sacramento-San Joaquin Delta location rather than a verified geographic Delta indicator.; POLY_COUNTY: Sorted pipe-joined unique county values across the application mapped geospatial rows.; POLY_HUC8: Sorted pipe-joined unique 8-digit hydrologic unit codes across mapped rows.; POLY_BASIN_NAME: Sorted pipe-joined unique subbasin names across mapped rows.; POLY_WATERSHED_NAME: Sorted pipe-joined unique watershed names across mapped rows.; POLY_LATITUDE: First nonempty nonzero latitude in source row order across mapped rows; decimal degrees WGS84; numeric zero is the publisher missing sentinel and becomes empty.; POLY_LONGITUDE: First nonempty nonzero longitude in source row order across mapped rows; decimal degrees WGS84; numeric zero is the publisher missing sentinel and becomes empty."
+    ],
+    "title": "Calwatrs Water Right Application Failure"
+  },
+  "publication_commits": {
+    "github": "2284e80ab602e156c1db6f52d0fd7e67304f5bef",
+    "huggingface": "a58bc099ecbeaff7ca0294f35a08b79d20d26174"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "d7232a36d5522863727c0744ab1a30db2ed836cf5fa8239da43d361f8238f94b",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-dddf1f435981e3dc",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "California State Water Resources Control Board",
+    "url": "https://publish.data.ca.gov/dataset/21d7fd1d-9f9b-4ab5-81cb-a88a767deb84/resource/ffaafa32-04c2-4d3e-9765-8338e6268c7a/download/geospatial_relationships_datadictionary.csv"
+  },
+  "splits": {
+    "eval": {
+      "rows": 623
+    },
+    "holdout": {
+      "rows": 630
+    },
+    "train": {
+      "rows": 2973
+    }
+  },
+  "summary": "Will a new California water-right application be cancelled or rejected rather than approved?",
+  "task_type": "binary-classification",
+  "title": "Calwatrs Water Right Application Failure",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-calwatrs-water-right-application-failure",
+    "github_release": "https://github.com/earino/factory-calwatrs-water-right-application-failure/releases/tag/v-dddf1f435981e3dc",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-calwatrs-water-right-application-failure",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-calwatrs-water-right-application-failure/tree/v-dddf1f435981e3dc",
+    "version": "https://earino.github.io/factory-calwatrs-water-right-application-failure/versions/v-dddf1f435981e3dc/",
+    "website": "https://earino.github.io/factory-calwatrs-water-right-application-failure/"
+  }
+}
