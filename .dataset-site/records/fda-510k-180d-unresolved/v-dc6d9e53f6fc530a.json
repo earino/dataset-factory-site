@@ -1,0 +1,318 @@
+{
+  "artifact_version": "ad64da0015e9541c9a7bd47ba0922b5859990c0c32244c9ce4027066fb75bf18",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 763,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "efe4dca400d614d3df3e1d9203b21de29e7748e5bb680add01e7413d1baf8628"
+    },
+    "LICENSE.md": {
+      "bytes": 983,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "14cf2279b1f94effc5adb2bd9cf8d44cd6f27e8fd674e2ab13c9be3e565c8807"
+    },
+    "README.md": {
+      "bytes": 5856,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/README.md",
+      "hf_path": "README.md",
+      "sha256": "b65af4d3d98f917312061e99c36dfab05588ca51d8a77df3111af38b00501af6"
+    },
+    "SOURCES.json": {
+      "bytes": 11899,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "2052d3408f9b4f7d2a7d2c46d3dd25efe1c2c6d160a58443e9b28d2bbfeba00c"
+    },
+    "evaluation.json": {
+      "bytes": 1841,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "25bdb860f315f17c676177e34651ff0e20d4f5408c4c2b5e7cf65db7950eeda4"
+    },
+    "extract__meta.json": {
+      "bytes": 1685,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "7ddc22d3e3fd8f2442a79f2919b77f147f22d480d14fb498105326801f66146b"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 217005,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "08ce0769dc1000b29c9982c38422811c1e22b6b1084636018865db228981a31b"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 325683,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "f79857061fc99e42c9b1e2e434ac9a4ec41ad2ec267250fec243f12ada374292"
+    },
+    "extract__public__train.csv": {
+      "bytes": 1133412,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "281caa4a7b559c6b9dfe7c3fd3f0aaffc37128af8801d6ca4b2d0d77a27c9e5d"
+    },
+    "extract__quality.json": {
+      "bytes": 22425,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "e81d3156a7e9dd51061e4da3e71f7b8d75e1194b123355206c570e56d89f757c"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17667,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "a00c1e323864a864410ca4f6b54222be440204690ffea50ee72f7e8a1860787c"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 28596,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "bb7661797daa4404a2e1869923d9f80fc1294e12afe58981469b3e03949dea1b"
+    },
+    "reproduction__construction.json": {
+      "bytes": 23111,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "e1d15257bd38880934835f6f3582360f6429c1fa980f396246d12567dcf5a0de"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 15334,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "a5eea0c85f459a42454aa40b87eb4e74c8075d4382d1f94a80849d4e58b8f5c6"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 37141,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "258477b6a1ffe6ab23928eb5502ca07d34100f7f3e0a9a0fb4eebbce8a931d46"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 41687085,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "2f9d273a2df1d6c66d980cc1b4d1c7170f8e920bb2fc27db3cfc55820f1b924e"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/download/v-dc6d9e53f6fc530a/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5244281505452442,
+      "Validation calendar_identity brier": 0.2438871004955214,
+      "Validation full_model auc": 0.6661679544578494,
+      "Validation full_model brier": 0.2218481414425598,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.24418978670279945
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "fda-510k-180d-unresolved",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "U.S. Food and Drug Administration (openFDA)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-fda-510k-180d-unresolved",
+  "hf_repository": "earino/factory-fda-510k-180d-unresolved",
+  "licenses": {
+    "attribution": "Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)",
+    "citation": "Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Public Domain and CC0 1.0 Universal"
+  },
+  "limitations": [
+    "The openFDA 510(k) endpoint is a releasable/decided-record file; submissions still pending or never recorded are absent, so the frame is conditional on eventual presence and cannot estimate a live pending queue.",
+    "The label uses calendar days from receipt to the recorded decision date; it includes applicant hold time and is not FDA review days or the MDUFA 90-FDA-day decision goal.",
+    "Applicant strings are not normalized to corporate families; repeated applicants create clustering and the prior-submission counts are exact-string counts, not firm-level counts.",
+    "The 180-day threshold is a design choice for launch planning, not a statutory or MDUFA deadline.",
+    "Product codes, clearance types, and review practices drift over 2015-2023; the model is retrospective and should not be read as a historical real-time deployment.",
+    "The K-prefix restriction excludes DEN and BK records; other 510(k) record types and CBER submissions are out of scope.",
+    "The legacy PMN96CUR.ZIP has a stale Data.gov metadata record listing ODC-ODbL; this release deliberately uses the openFDA API under current CC0 terms and does not relicense the ZIP.",
+    "CC0 covers copyright and related rights to the extent allowed by law; it does not grant trademark rights or clear any non-copyright database rights in third countries.",
+    "No contact names, street addresses, or patient data are included; no GMDN content is used.",
+    "The openFDA 510(k) endpoint is a releasable and decided-record file; submissions still pending or never recorded are absent, so the frame is conditional on eventual presence and cannot estimate a live pending queue. This also undercounts submissions that would have been unresolved at the cutoff but had no recorded decision at extraction.",
+    "The label uses calendar days from receipt to the recorded decision date. It includes applicant hold time and is not FDA review days or the MDUFA decision goal.",
+    "Applicant strings are not normalized to corporate families. Prior-submission counts are exact-string counts within the downloaded source universe, not firm-level or all-history counts.",
+    "Product codes, clearance types, and review practices drift across the studied years. The model is retrospective and is not a historical real-time deployment.",
+    "The K-prefix restriction excludes DEN and BK records. Other 510(k) record types and CBER submissions are out of scope. Non-K records are counted and excluded rather than aborting the build.",
+    "The source is a current openFDA snapshot. No as-of revision ledger is published, so historical field availability and backfills are unverified; training_label_timing is unverified.",
+    "Missing categorical values other than state are represented as UNKNOWN. State blanks are retained as publisher-meaningful blanks for foreign applicants. Missing data is not treated as zero.",
+    "Prior counts use the downloaded source universe including embargo-gap records with earlier receipt dates, but exclude pre-2015 history and records not present in the API extract. This is a material interpretation of earlier records.",
+    "No full-row availability ledger exists. Feature availability is documented at prediction time from publisher field semantics, but the historical publication lag of openFDA updates is not measured.",
+    "The build checks publisher source examples and field coverage. If the API changes, the build fails rather than silently redefining the task.",
+    "No persistence reference applies because rows are distinct submissions, not repeated periodic measurements.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a 510(k) premarket notification received by FDA remain without a recorded final decision 180 calendar days after receipt?",
+      "Population: All K-prefixed 510(k) submissions in the openFDA releasable and decided-record API with date_received in the three fixed modeling windows, with a nonmissing product_code. Rows with unusable date_received or decision_date, a decision date earlier than receipt, or missing product_code are dropped. The source frame contains only records with a recorded decision, so pending or never-recorded submissions are absent; this is a source-frame limitation, not outcome-based row selection.",
+      "Target: Binary: target = 1 if `decision_date` is later than `date_received` + 180 calendar days; target = 0 if `decision_date` is on or before that cutoff. Drop rows with missing or unparseable dates or `decision_date` < `date_received`. `decision_code` and `decision_description` are never used in the label.",
+      "Prediction time: At the FDA Document Control Center receipt date recorded in date_received, before FDA review interactions. All shipped features use values present at receipt or counts of strictly earlier date_received records.",
+      "Splits: Fixed chronological boundaries by `date_received`: train 2015-01-01 to 2020-06-30; embargo 2020-07-01 to 2020-12-31; eval 2021-01-01 to 2022-06-30; embargo 2022-07-01 to 2022-12-31; holdout 2023-01-01 to 2023-12-31. No random shuffle. Each split ends at least 180 days before the next begins, so every training label is determined before the next split's decision instant. Historical-count features use only records with earlier `date_received`; no row uses its own or a later row's `decision_date`.",
+      "Outcome horizon: 180 calendar days after `date_received`; the label is determined at that cutoff even when the eventual `decision_date` is later.",
+      "Inputs: product_code: Three-letter FDA device product code assigned to the submission.; device_class: FDA risk class derived from the product code, read from the nested openfda.device_class value.; review_advisory_committee: FDA review panel code derived from the product code.; clearance_type: Submission method such as Traditional, Special, or Abbreviated.; third_party_flag: Y or N flag indicating whether the 510(k) was reviewed by an accredited third party.; statement_or_summary: Whether the submission contains a 510(k) Summary or a 510(k) Statement.; country_code: Applicant country code.; state: Applicant U.S. state code; blank for foreign applicants.; receipt_year: Calendar year of date_received.; receipt_month: Calendar month of date_received.; applicant_prior_submissions: Count of earlier K-prefixed records with the same exact applicant string and strictly earlier date_received within the downloaded source universe.; product_code_prior_volume: Count of earlier K-prefixed records with the same product_code and strictly earlier date_received within the downloaded source universe."
+    ],
+    "title": "Fda 510K 180D Unresolved"
+  },
+  "publication_commits": {
+    "github": "aa09f7c5b09c07c87296196c6dca17cc9aa4fa0b",
+    "huggingface": "c0c07397976e4ef2c46ce302ad011aa7e755f89d"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "81fc0a8d0ebf1491781bff2229c222ee246e6b3ad16be148f15334bee44be320",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-dc6d9e53f6fc530a",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "U.S. Food and Drug Administration (openFDA)",
+    "url": "https://open.fda.gov/fields/deviceclearance_reference.pdf"
+  },
+  "splits": {
+    "eval": {
+      "rows": 4708
+    },
+    "holdout": {
+      "rows": 3135
+    },
+    "train": {
+      "rows": 16468
+    }
+  },
+  "summary": "Will a 510(k) premarket notification received by FDA remain without a recorded final decision 180 calendar days after receipt?",
+  "task_type": "binary-classification",
+  "title": "Fda 510K 180D Unresolved",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-fda-510k-180d-unresolved",
+    "github_release": "https://github.com/earino/factory-fda-510k-180d-unresolved/releases/tag/v-dc6d9e53f6fc530a",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-fda-510k-180d-unresolved",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-fda-510k-180d-unresolved/tree/v-dc6d9e53f6fc530a",
+    "version": "https://earino.github.io/factory-fda-510k-180d-unresolved/versions/v-dc6d9e53f6fc530a/",
+    "website": "https://earino.github.io/factory-fda-510k-180d-unresolved/"
+  }
+}
