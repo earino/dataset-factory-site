@@ -1,0 +1,311 @@
+{
+  "artifact_version": "974fd4b2abd268194473fd2722b44027669223ac48f40befc5cb85642ec5b9e8",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 736,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "fdc47a54be6ade5e0a12f4174d0589ee6ad5d12bc773bcbf03e597f045b40181"
+    },
+    "LICENSE.md": {
+      "bytes": 924,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "e7e7605b7262f410a3f656ef4500eb5a9e7bb25333e8dea92ce0fb1b6c895aed"
+    },
+    "README.md": {
+      "bytes": 5460,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/README.md",
+      "hf_path": "README.md",
+      "sha256": "7cd37db39b8d6d74d48ceefd98f0da2dd71967f2cdca50ff0c0a67bbe03aa2e5"
+    },
+    "SOURCES.json": {
+      "bytes": 3715,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "174f2fb7d1b381a32a6493054c718c0316848ab86ecbe5b6759ec50d69bd60ee"
+    },
+    "evaluation.json": {
+      "bytes": 1412,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "cefc5e8a1eaf0fe7ff59a3d5f1d1786552ae25a4110008f63956b1577bc15ace"
+    },
+    "extract__meta.json": {
+      "bytes": 1588,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "f50606d95cb0d4fec56560a64a360fbe9d2f4dd25d28cb04fe5271019ceae488"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 30381001,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "04c767ec1f0110c2d95e7f2fc403c0a6e47d2f102b73e0630aea0621aa2a1274"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 82865246,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "eb3c5fca02bb9455c0763e6f4f252d1a60ccb12e85abb38b3fb52cb383eafef9"
+    },
+    "extract__public__train.csv": {
+      "bytes": 154005084,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "834de0fb6bb1532a344bf1dbdf7eae7ca7050a7985b7e162c56d4d1616fb7c11"
+    },
+    "extract__quality.json": {
+      "bytes": 19073,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "f9cbf761a55306b1796af8b50f8db2d4f449f60143748847aeb7d14d93f7eb1d"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17196,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "d60cbe2cedefcd7f36db6c3a3d1dcea4f58a92a68889e207e017e64b4e6903a5"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 14024,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "cff32248996b34f0452e90e1beff63b12da9d09c80817ac1265a78f3cfad39aa"
+    },
+    "reproduction__construction.json": {
+      "bytes": 21806,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "7e075c48d8780d64979d7fcd94ca1e2d1d7f862e56cc971c8f18447f2ea06c8c"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 14933,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "be9e78bea530112a3fe826b0af1a878b3643682e30a843ad6e3d3d372296a663"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 6403,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "0a28adad93c5c29a3beebc2d8ffbbc8ef8167152ce22817362f2584a507b4442"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 335563474,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "940b868da80eb317c2f255e29350e550e84cdf5f05637cf58316f4fd4af7188b"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-ew-home-resale-36m/releases/download/v-7cd8d13170016748/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5014717135921922,
+      "Validation calendar_identity brier": 0.05330395264008122,
+      "Validation full_model auc": 0.61121754137175,
+      "Validation full_model brier": 0.05261682967167466,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.05330215435498335
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "ew-home-resale-36m",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "HM Land Registry (UK Government)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-ew-home-resale-36m",
+  "hf_repository": "earino/factory-ew-home-resale-36m",
+  "licenses": {
+    "attribution": "Contains HM Land Registry data © Crown copyright and database right 2021. This data is licensed under the Open Government Licence v3.0.",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Open Government Licence v3.0"
+  },
+  "limitations": [
+    "Only the 16 documented transaction fields are usable once the address fields are withheld; there is no floor area, room count, condition, energy rating or neighbourhood variable, so attainable signal is limited and the task is deliberately hard.",
+    "Property identity is a normalised Postcode + PAON + SAON string, not a stable identifier; conversions of houses into flats, renumbering and mis-keyed addresses create both false matches and missed matches.",
+    "PPD excludes sales not for value, right-to-buy discounts, transfers between parties (for example on divorce), compulsory purchase and leases of seven years or less, so the population is not all housing transactions.",
+    "2020-2021 index sales are excluded by design, so eval and holdout straddle the pandemic; their 36-month label windows still overlap the 2021-2022 boom and the 2022-2023 slowdown.",
+    "A zero can mean the property did not sell or that a later sale had not been lodged by the October-2026 vintage; registration lag under-counts resales in the most recent label windows.",
+    "Current-vintage retrospective construction: the yearly files are monthly-updated snapshots, so historical rows reflect later corrections and late registrations and do not demonstrate what an operational system saw at the time.",
+    "The Royal Mail / Ordnance Survey address fields are used only for internal matching and are never redistributed; anyone rebuilding the dataset must obtain their own copy of PPD and rely on the separate permission for personal/non-commercial use or for providing residential property price information services.",
+    "England and Wales only; Scotland and Northern Ireland keep separate registers, so results do not transfer.",
+    "Current-vintage retrospective construction: the yearly PPD files are monthly-updated snapshots, so historical rows include later corrections and late registrations and do not prove what an operational system saw at prediction time.",
+    "The 36-month label requires repeated sales; registration lag can cause a true later sale to be absent from the vintage. The builder checks that the release extends through every included row horizon before treating absence as a 0.",
+    "label_source_columns now names only the withheld address fields used to resolve later sales of the same property. The label also depends on the future records' Date of Transfer, which is never shipped; the shipped date_of_transfer column is the index sale's own completion date, that is, the prediction instant and the conservative day-cluster event key, so it is carried as a non-feature column and is not a label source.",
+    "A zero can mean the property did not sell or that a later sale had not been lodged by the release vintage; registration lag under-counts resales in the most recent label windows.",
+    "The Royal Mail and Ordnance Survey address fields are used only for internal matching and are never redistributed; anyone rebuilding the dataset must obtain their own copy of PPD and rely on the separate permission for personal or non-commercial use.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a residential property that has just been sold in England or Wales be sold again within 36 months?",
+      "Population: Category A (Standard Price Paid) PPD transactions in England and Wales whose Date of Transfer lies in the fixed train window 2018-01-01 to 2019-12-31, eval window 2022-01-01 to 2022-12-31, or holdout window 2023-01-01 to 2023-06-30; 2020-2021 index sales are excluded by rule. A row is the earliest eligible sale per normalised property key (upper-cased collapsed Postcode + PAON + optional SAON) within each split, after excluding any candidate with any PPD record for the same key in the 180 days before its transfer date. Postcode and PAON must be present. The label is 1 only if a later PPD record for the same key has a transfer date strictly after the index date and on or before the index date plus 36 months; otherwise 0 only when the release vintage covers the full horizon.",
+      "Target: 1 if a later Price Paid Data record exists for the same property key (normalised Postcode + PAON + SAON) with a Date of Transfer strictly after the index date and no more than 36 months after it; 0 if no such record appears in the release vintage.",
+      "Prediction time: The Date of Transfer (completion) of the index sale, shipped as the carried date_of_transfer time column. Only fields on that single transaction record plus national property-type medians computed from PPD sales dated before the first day of the index month are used.",
+      "Splits: Fixed chronological boundaries on the index Date of Transfer: train 2018-01-01 to 2019-12-31; eval 2022-01-01 to 2022-12-31; holdout 2023-01-01 to 2023-06-30. 2020-2021 index sales are excluded by rule. No property contributes more than one row per split, and every feature is either on the index record or built from earlier months' national aggregates, so no train label can reach an eval or holdout row; no additional embargo is needed. The latest label window closes on 2026-06-30, inside the October-2026 vintage.",
+      "Outcome horizon: 36 months from the index completion date.",
+      "Inputs: price: Sale price stated on the transfer deed in GBP, shipped as an integer amount.; property_type: Publisher code D detached, S semi-detached, T terraced, F flat or maisonette, O other.; new_build: 1 when the publisher old_new flag is Y (newly built at this sale), 0 when N (established building).; tenure: Publisher duration code F freehold, L leasehold, U unknown.; transfer_month: Month of year 1-12 of the Date of Transfer, used as a calendar-seasonality control; the full index date remains in the carried date_of_transfer column.; price_to_trailing_type_median: Index sale price divided by the national median Category A price for the same property_type over the 12 months ending the month before the index month. NaN when no usable prior median exists; missing is not zero.; trailing_type_price_trend: Current 12-month type-specific national median divided by the previous 12-month median, minus 1, with both windows ending before the index month. NaN when a full prior window is unavailable; missing is not zero."
+    ],
+    "title": "Ew Home Resale 36M"
+  },
+  "publication_commits": {
+    "github": "cfc41bc4723e3d195e59a278f144b55a7259c26d",
+    "huggingface": "d97d580ff0d2466789442eb4e38a3347cbb750e4"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "3421583d064a8aa4415a26fb2312e2b96572fd20efca497039904f17c2f7af36",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-7cd8d13170016748",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "HM Land Registry (UK Government)",
+    "url": "https://www.gov.uk/guidance/about-the-price-paid-data"
+  },
+  "splits": {
+    "eval": {
+      "rows": 901351
+    },
+    "holdout": {
+      "rows": 328205
+    },
+    "train": {
+      "rows": 1679780
+    }
+  },
+  "summary": "Will a residential property that has just been sold in England or Wales be sold again within 36 months?",
+  "task_type": "binary-classification",
+  "title": "Ew Home Resale 36M",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-ew-home-resale-36m",
+    "github_release": "https://github.com/earino/factory-ew-home-resale-36m/releases/tag/v-7cd8d13170016748",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-ew-home-resale-36m",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-ew-home-resale-36m/tree/v-7cd8d13170016748",
+    "version": "https://earino.github.io/factory-ew-home-resale-36m/versions/v-7cd8d13170016748/",
+    "website": "https://earino.github.io/factory-ew-home-resale-36m/"
+  }
+}
