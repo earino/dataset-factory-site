@@ -1,0 +1,315 @@
+{
+  "artifact_version": "dd6ad05c558205d961ee4d9400614a0796bdb4304d22ef3129b29b8012c92191",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 860,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "a3bca3382ad64aaa8973ca22c18b51a520327cf3c97687a9773b4ff4a2488603"
+    },
+    "LICENSE.md": {
+      "bytes": 1152,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "c8a1388f0f8718b003f7497b6cbb7fc61b4b7a189a2689301918bc354bb5ba43"
+    },
+    "README.md": {
+      "bytes": 5306,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/README.md",
+      "hf_path": "README.md",
+      "sha256": "3072d61e258428158b01c749ceeec84c6448b5ac95b4c34add1c8fd63ab53a4a"
+    },
+    "SOURCES.json": {
+      "bytes": 1063,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "457c9d3f3f35eba458255a645a7fa0bddcedd21b14ec763064072fc12f6ec3a4"
+    },
+    "evaluation.json": {
+      "bytes": 1850,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "a52f6de8b24b1750745a7df83a9bdab8ba809c13309c4551e8bd2b4802426712"
+    },
+    "extract__meta.json": {
+      "bytes": 1447,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "79f4b620d60b3ceeac75b2b7a131632448b4d3e951aa0f0b60020645cea1a0f8"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 1824550,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "69283f84cdf3ca94845cc82d265c785f8351096910b80c7795cd9c9582ad9af0"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 2245386,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "71bdd75342645d6b4aa0710b3517ac949a2c4c4c0313a87db4cc28d28875c7fd"
+    },
+    "extract__public__train.csv": {
+      "bytes": 4466209,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "3714a98a058ee3b0ee0924c4342dbfed4965f3c3cfbc32a11f852de011f55e3b"
+    },
+    "extract__quality.json": {
+      "bytes": 21204,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "9e75ee3df18656138d7daf134035a6a74ed0223526c779565644970dbd5d50ec"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17027,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "45a95a1bdb600d68fe1cb51b6faa368a63f666f87f604d63fca06ebdd18c0e6b"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 24902,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "0fc69c29d5af7c8382abe0d643b55f53435d0b2c76d3e8472c48df9f3d4f90d9"
+    },
+    "reproduction__construction.json": {
+      "bytes": 21725,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "2f972fabd46e43c6fef15357266dcfa13e3156a866275b8202ecbb02c0cf0636"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 12518,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "5eaac139acbe03577e68608d8dbfce16e8c7321175a537b2a1da3a8c1651e785"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 8230,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "e354fdbd77e839a15726eeadb495ad9794e3f6a1ad89ccc13ba51d193a90e829"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 3217702,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "57a2f5e3507bc859e66b155cef740ccdefc34b2eda62dd826385e5d565469f68"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/download/v-3b90075188c66baf/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5070575346620797,
+      "Validation calendar_identity brier": 0.18904745020060176,
+      "Validation full_model auc": 0.776520547523453,
+      "Validation full_model brier": 0.15601398905252936,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.18899610456976482
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "nyc-tort-claim-settlement",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "Office of the Comptroller, City of New York (NYC Open Data)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-nyc-tort-claim-settlement",
+  "hf_repository": "earino/factory-nyc-tort-claim-settlement",
+  "licenses": {
+    "attribution": "Publisher designation: Office of the Comptroller, City of New York; no attribution required under Local Law 11, citation of NYC Open Data encouraged",
+    "citation": "Office of the Comptroller, City of New York. Claims Report - Underlying Settlements and Claims Filed Data. NYC Open Data.",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "NYC Open Data Law, Local Law 11 of 2012, § 23-502(d) — no license required; no registration or usage restrictions"
+  },
+  "limitations": [
+    "Current-vintage retrospective labels: the three-year outcomes are observed because the snapshot extends through FY2023, but training labels mature after later cohorts' filing dates; this does not establish historical operational availability.",
+    "The dataset is a claim-action ledger, not a clean one-row-per-claim table: a claim can appear in FILED and multiple SETTLED rows, so construction must deduplicate by claim number and aggregate agency or borough when they differ.",
+    "Features are coarse: there is no injury severity, medical cost, demand amount, claimant demographics, or litigation history; the agency field is the alleged agency, not an adjudicated liability finding.",
+    "The cohort is limited to FY2017-FY2020 so every claim has a full three-year follow-up; later claims are censored.",
+    "The dataset is refreshed annually and the 2025-01-13 snapshot may not include later corrections; the Socrata portal may rate-limit or block non-browser clients, so use a normal User-Agent and cache the downloaded file.",
+    "Disposition amounts are gross settlement amounts, not inflation-adjusted or net of liens and costs; the binary target ignores amount magnitude.",
+    "Upstream records remain subject to NYC Open Data Law; any CC0 dedication applies only to our derived construction code and labels, not to the upstream dataset.",
+    "Current-vintage retrospective ledger: no historical as-of snapshots or full-row availability ledger were supplied. Historical feature availability at each filing date is assumed from the current export, not proven.",
+    "Training labels mature after later cohorts are filed. training_label_timing is unverified, so this is not a historical forecasting claim.",
+    "Publisher CLAIM TYPE is a subject-matter taxonomy, not literal PI or PD codes. The repair treats a parenthesized (PI) suffix as personal injury and unsuffixed values as property damage; that mapping is an assumption from observed value naming, not a publisher data dictionary read in this phase. The frozen PI-or-PD population is implemented by retaining all filed tort claims with complete filing-time fields.",
+    "Claims with no qualifying positive settlement but with ambiguous settlement evidence are excluded as unknown rather than labeled negative.",
+    "Multiple FILED rows for a claim are collapsed by first source-order FILED record; conflicting agency, borough or claim-type values in duplicate FILED records are counted but not reconciled.",
+    "The source ledger can contain claims only as SETTLED; those are outside the FILED cohort.",
+    "Features are coarse and omit injury severity, demand, medical cost and litigation history; AGENCY is alleged responsibility, not adjudicated liability.",
+    "DISPOSITION AMOUNT is gross and not inflation-adjusted; the binary target ignores amount magnitude.",
+    "No persistence score column is available; persistence reference is null.",
+    "The annual current snapshot may omit later corrections, and Socrata access can rate-limit.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a tort claim filed against New York City result in a paid settlement within three years of filing?",
+      "Population: Claims with a FILED record in the NYC Comptroller Claims Report, filed from 2016-07-01 through 2020-06-30 (FY2017 through FY2020), with non-missing filed date, occurrence date, borough, agency and claim type and a valid claim number; one row per claim after deterministic deduplication. The publisher CLAIM TYPE field is a subject-matter taxonomy rather than literal PI or PD codes: values with a parenthesized (PI) suffix are treated as personal-injury claims and unsuffixed values as property-damage claims, so under that convention every filed tort claim belongs to the frozen PI-or-PD population. Claims that appear only as SETTLED records are outside the cohort. A claim with no qualifying positive settlement but with ambiguous settlement evidence is excluded as unknown rather than labeled negative.",
+      "Target: Binary y=1 if the claim has at least one SETTLED row with the same claim number, DISPOSITION AMOUNT > 0, and DISPOSITION DATE on or before FILED DATE + 3 years; otherwise y=0",
+      "Prediction time: The claim FILED DATE, the date the notice of claim is filed with the Comptroller; filed_date is both the time column and the decision instant, before any SETTLED record exists.",
+      "Splits: Fixed chronological boundaries by FILED DATE: train 2016-07-01 to 2018-06-30 (FY2017-FY2018); eval 2018-07-01 to 2019-06-30 (FY2019); holdout 2019-07-01 to 2020-06-30 (FY2020). No claim is shared across splits. The fixed three-year outcome window is the only embargo; all cohort labels are observed by 2023-06-30. This is a current-vintage retrospective benchmark: training labels mature after later cohorts are filed, so it does not establish historical operational availability.",
+      "Outcome horizon: Three years from the claim's FILED DATE; the FY2017-FY2020 cohorts are fully observed by the FY2023 settlement cutoff (2023-06-30)",
+      "Inputs: claim_type: Claim type code from the notice of claim. The raw publisher value is shipped; it is not a literal PI or PD flag. A parenthesized (PI) suffix denotes personal injury and unsuffixed values are treated as property damage.; borough: Borough where the claim arose, as recorded on the FILED record.; agency: City agency alleged responsible for the occurrence; not an adjudicated liability finding.; occurrence_month: Calendar month YYYY-MM of OCCURRENCE DATE.; days_to_file: Calendar days from OCCURRENCE DATE to FILED DATE; negative values are retained if the source chronology reports them.; filed_month: Calendar month YYYY-MM of FILED DATE."
+    ],
+    "title": "Nyc Tort Claim Settlement"
+  },
+  "publication_commits": {
+    "github": "eed4ba06f930cb99856ed82352f86f913bf02bd2",
+    "huggingface": "a9bd9c201876258aaa61d21b36d2021fc2036b62"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "c6a2fce28760f62df2ebe8d214bdfd2931fd30bb9aa78a8f1640cda3ea725406",
+  "release_date": "2026-12-27",
+  "release_schema": "factory-1",
+  "release_tag": "v-3b90075188c66baf",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "Office of the Comptroller, City of New York (NYC Open Data)",
+    "url": "https://data.cityofnewyork.us/api/views/ex6k-ym48/files/ef776d58-459a-4648-a37f-3f3ac86a42b5?download=true&filename=NYC_Comptroller_Underlying_Settlements_and_Claims_Filed_Data_Data_Dictionary.xlsx"
+  },
+  "splits": {
+    "eval": {
+      "rows": 21547
+    },
+    "holdout": {
+      "rows": 19461
+    },
+    "train": {
+      "rows": 44944
+    }
+  },
+  "summary": "Will a tort claim filed against New York City result in a paid settlement within three years of filing?",
+  "task_type": "binary-classification",
+  "title": "Nyc Tort Claim Settlement",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-nyc-tort-claim-settlement",
+    "github_release": "https://github.com/earino/factory-nyc-tort-claim-settlement/releases/tag/v-3b90075188c66baf",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-nyc-tort-claim-settlement",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-nyc-tort-claim-settlement/tree/v-3b90075188c66baf",
+    "version": "https://earino.github.io/factory-nyc-tort-claim-settlement/versions/v-3b90075188c66baf/",
+    "website": "https://earino.github.io/factory-nyc-tort-claim-settlement/"
+  }
+}
