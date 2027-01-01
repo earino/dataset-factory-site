@@ -1,0 +1,314 @@
+{
+  "artifact_version": "f0f3b11ae4c56691344af1c7c65cdadf5cc3bcfe38e0566625da7a0c94c21fb9",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 845,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "3d4fdbbe8b329c427aab1e602a239685c3fe63f58db50cd68d037b7198be9815"
+    },
+    "LICENSE.md": {
+      "bytes": 1307,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "ac071cc7fa2d19dcfce9348c061c4055c478a38d681aea94b16b5cfa3bb9a1da"
+    },
+    "README.md": {
+      "bytes": 5554,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/README.md",
+      "hf_path": "README.md",
+      "sha256": "b5461363bf3d60c0c046dbb454faeed75a4e91fc3ca2f8b350e86cb5c105289d"
+    },
+    "SOURCES.json": {
+      "bytes": 39558,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "453f3cee3dd890162c0fec93ba755ce538b61eba8f41b044147f5009cf172adc"
+    },
+    "evaluation.json": {
+      "bytes": 1408,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "480025caab10600e5ba36279962bcf046e8e7c4424b37f92ba55fd9c01091a75"
+    },
+    "extract__meta.json": {
+      "bytes": 1891,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "b74f9fc14cf8e1f85eabeee708ad9b3d7a66524cf5cc4f64451d281564905a4b"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 798740,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "73fe1e3ef2da9ae3fadaf5e90e4acf64b8cd51c9c8ad02b5d8ba2cf87a0b7130"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 434839,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "b483bfb8f8d34bc31662b0d9cb43732d99b2756b85ec21d7f592bfdefa28c94c"
+    },
+    "extract__public__train.csv": {
+      "bytes": 2740169,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "9c4d63a1dbdf74ab50bf97c8c1fea727997c005117a1404b6ee82136c0643736"
+    },
+    "extract__quality.json": {
+      "bytes": 24498,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "fcaf87e4cc0ad665a4eaf021c838a0e7e282424cc719ef4b64e6069b1442a16e"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 21974,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "191f8fc8b638d43a34ba162c916978456f20bd1b0bf3d2beb231d9aba95356cb"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 22340,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "6f771e48c4f72117ae1ba33f017217b396acd7320b67ab50458f6432e9a3e6ae"
+    },
+    "reproduction__construction.json": {
+      "bytes": 22892,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "d121b983a233c49f0d524d712d749bf034ee6bd4b617f47d3778343237f2e418"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "0e22e732778f3b2433f5288dc200d46f26dd1a311b49282e3cac06e4cb524e28"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 65492,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "fb4beac4343d24eb455885151b9529a27cdff2e14dcd350031bae8792ba39630"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 18266,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "6f633e1aee92867a55ff3b3ba75ca5a75de8f7d09744b1eb3cf720f7f55ba517"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6539,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "6c134aa7bd00cd0938ad6ff540154fe9bf90f72344ba9c738a66d96a4268f14a"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 14957,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "3239375b83aadb5df76a7a1cedd079b12c81cb9a5929e3874e5b099952305652"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 4317241,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "354db1033097c6202499fb1b335cadb10607c17c6293cb5b2dd8f507f93dc290"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-nid-dam-condition-screening/releases/download/v-3daa6a4ba8c064c3/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.48718386586445217,
+      "Validation calendar_identity brier": 0.20646620707369864,
+      "Validation full_model auc": 0.7682973087159118,
+      "Validation full_model brier": 0.16338555660761586,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.2038099454308262
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "nid-dam-condition-screening",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "U.S. Army Corps of Engineers (USACE), National Inventory of Dams; distributed in the National Transportation Atlas Database by the Bureau of Transportation Statistics (BTS)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-nid-dam-condition-screening",
+  "hf_repository": "earino/factory-nid-dam-condition-screening",
+  "licenses": {
+    "attribution": "Acknowledgment of the U.S. Army Corps of Engineers (USACE) https://nid.sec.usace.army.mil/# and the Bureau of Transportation Statistics (BTS) [distributor].",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Public domain - U.S. Government work under 17 U.S.C. § 101; NTAD metadata declares it \"not protected by any U.S. copyrights\" and \"available for unrestricted public use\""
+  },
+  "limitations": [
+    "Current-vintage snapshot: attributes (height, storage, type, hazard class, even YEAR_COMPLETED's neighbours) are as recorded in the 2026 register, not as they stood at each historical assessment date. This is retrospective research and does not demonstrate what an operator would actually have had on hand in, say, 2019.",
+    "No dam appears twice, so the dataset cannot support any within-dam change modelling; the task is a cross-sectional screen, not a deterioration forecast.",
+    "The label is a regulatory judgement that varies by state program; jurisdiction is both a legitimate control and a potential shortcut, so state/agency base-rate baselines are mandatory to interpret any gain.",
+    "60% of records are 'Not Rated' or blank, and rating coverage is itself an artefact of agency practice, so the labelled population is a non-random subset of U.S. dams and performance will not transfer to unrated dams without further argument.",
+    "Condition ratings are coarse and partly judgemental; inter-rater and inter-agency reliability is not published, so some irreducible label noise is expected.",
+    "The public service occasionally refused requests during research (HTTP 400 on f=csv, intermittent DNS/SSRF failures). The build must retry and checksum pages; if the host becomes unavailable the dataset cannot be rebuilt as specified.",
+    "Deliberately excluded to avoid label leakage: CONDITION_ASSESSMENT, CONDITION_ASSESS_DATE (split key), OPERATIONAL_STATUS (defined in terms of remediation triggered by the rating), LAST_INSPECTION_DATE (the same inspection event), DATA_UPDATED, and YEARS_MODIFIED (modifications can postdate the assessment).",
+    "Current-vintage snapshot: attributes are as recorded in the register now, not proven to be the values on file at each historical assessment date.",
+    "No per-row publication ledger exists for this register, so when each training label became available is unverified; the assessment date is the event date and every training assessment precedes the eval window.",
+    "The service emits a Not Available placeholder in CONDITION_ASSESSMENT that the published data dictionary does not enumerate; it is treated as unrated and excluded with its count reported, alongside Not Rated and blank ratings.",
+    "One assessment per dam in the snapshot: a cross-sectional screen, not a deterioration forecast.",
+    "The label is a state-varying regulatory judgement; state and source-agency base rates are required controls and possible shortcuts.",
+    "Rated dams are a non-random subset because roughly 60 percent of records are Not Rated or blank.",
+    "Condition ratings are coarse and partly judgemental; inter-rater reliability is unpublished.",
+    "The service rejected unsupported output formats and intermittently failed requests during research, so the build pages JSON, retries through fetch and checksums each page.",
+    "Excluded to avoid leakage: CONDITION_ASSESSMENT, CONDITION_ASSESS_DATE as a feature, OPERATIONAL_STATUS, LAST_INSPECTION_DATE, DATA_UPDATED and YEARS_MODIFIED.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Given only the physical, hydraulic, ownership and downstream-hazard attributes recorded for a dam, will the regulating agency rate its condition as Poor or Unsatisfactory at the upcoming condition assessment?",
+      "Population: Main dam structures only: IS_ASSOCIATED_STRUCTURE is No; CONDITION_ASSESSMENT in Poor, Unsatisfactory, Fair, Satisfactory; CONDITION_ASSESS_DATE not null; YEAR_COMPLETED 1800 through the assessment year; DAM_HEIGHT above 0; NID_STORAGE above 0. Not Rated, the service placeholder Not Available and blank ratings are unrated and excluded with their counts reported.",
+      "Target: y = 1 if CONDITION_ASSESSMENT is 'Poor' or 'Unsatisfactory'; y = 0 if it is 'Fair' or 'Satisfactory'. Records with 'Not Rated' or a blank rating are excluded from the labelled population, not assigned a negative label.",
+      "Prediction time: The date the condition assessment was recorded (CONDITION_ASSESS_DATE), treated as the instant just before the field inspection and rating that produced the label.",
+      "Splits: Chronological on CONDITION_ASSESS_DATE with fixed, frozen boundaries: train = assessment date <= 2023-12-31; eval = 2024-01-01 to 2024-12-31; holdout = assessment date >= 2025-01-01. No embargo interval is required because the snapshot holds one assessment per dam, so no dam appears in two splits; the entity-disjointness that an embargo would buy is already structural. Boundaries are fixed before any model is fit and are not tuned.",
+      "Outcome horizon: Contemporaneous: the rating assigned at that single assessment event (no forward window). Each dam contributes exactly one row, so there is no repeated-measures horizon.",
+      "Inputs: YEAR_COMPLETED: Four-digit year the original main dam structure was completed; age at assessment is derived as assessment year minus this value.; DAM_HEIGHT, DAM_LENGTH, NID_HEIGHT: Height (ft), crest length (ft) and rounded NID height of the embankment/structure.; NID_STORAGE, MAX_STORAGE, NORMAL_STORAGE, SURFACE_AREA: Reservoir storage at NID/ maximum / normal pool (acre-ft) and reservoir surface area (acres) - impoundment scale.; DRAINAGE_AREA: Upstream catchment area feeding the reservoir (sq mi); drives spillway design flood exposure.; PRIMARY_DAM_TYPE, DAM_TYPES, CORE_TYPES, FOUNDATIONS: Construction type (Earth, Concrete, Gravity, Rockfill, etc.), core and foundation material codes.; SPILLWAY_TYPE, SPILLWAY_WIDTH, MAX_DISCHARGE: Controlled/uncontrolled/none spillway, width (ft) and rated discharge capacity (cfs).; HAZARD_POTENTIAL: Downstream consequence class (High/Significant/Low/Undetermined) - an assigned consequence rating, not a condition rating.; PRIMARY_PURPOSE, PURPOSES: Primary and all current reservoir purposes (Irrigation, Hydroelectric, Flood Control, Water Supply, Recreation, Tailings, etc.).; PRIMARY_OWNER_TYPE, OWNER_TYPES: Federal / State / Local / Public Utility / Private ownership class.; STATE, PRIMARY_SOURCE_AGENCY, COUNTYSTATE: Jurisdiction and the agency that supplies the record - controls for differing state rating practice and reporting intensity.; LATITUDE, LONGITUDE: Dam centerline coordinates (NAD83 decimal degrees) - climate, seismicity and regional practice proxy."
+    ],
+    "title": "Nid Dam Condition Screening"
+  },
+  "publication_commits": {
+    "github": "df7e98cb0b8462f10b2d6dd25256d712b94dfb81",
+    "huggingface": "18389e0c4430490985cf30505f750f4bac356511"
+  },
+  "qualification": {
+    "gate_version": "1.6.2",
+    "result": "PASSED"
+  },
+  "record_sha256": "5f19caec14a81a3d1c92734f219ba8fce1c84fda95f757fbb2f36b1ab43a2209",
+  "release_date": "2027-01-01",
+  "release_schema": "factory-1",
+  "release_tag": "v-3daa6a4ba8c064c3",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "U.S. Army Corps of Engineers (USACE), National Inventory of Dams; distributed in the National Transportation Atlas Database by the Bureau of Transportation Statistics (BTS)",
+    "url": "https://www.transtats.bts.gov/NTADmetadata/Automated/USDOT_BTS_NTAD_Dams.xml"
+  },
+  "splits": {
+    "eval": {
+      "rows": 2523
+    },
+    "holdout": {
+      "rows": 4462
+    },
+    "train": {
+      "rows": 16044
+    }
+  },
+  "summary": "Given only the physical, hydraulic, ownership and downstream-hazard attributes recorded for a dam, will the regulating agency rate its condition as Poor or Unsatisfactory at the upcoming condition assessment?",
+  "task_type": "binary-classification",
+  "title": "Nid Dam Condition Screening",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-nid-dam-condition-screening",
+    "github_release": "https://github.com/earino/factory-nid-dam-condition-screening/releases/tag/v-3daa6a4ba8c064c3",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-nid-dam-condition-screening",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-nid-dam-condition-screening/tree/v-3daa6a4ba8c064c3",
+    "version": "https://earino.github.io/factory-nid-dam-condition-screening/versions/v-3daa6a4ba8c064c3/",
+    "website": "https://earino.github.io/factory-nid-dam-condition-screening/"
+  }
+}
