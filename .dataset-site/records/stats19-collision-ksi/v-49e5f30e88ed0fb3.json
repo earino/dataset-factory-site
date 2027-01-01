@@ -1,0 +1,312 @@
+{
+  "artifact_version": "35ba6e3f8161b1a3026f764d3199548da665b0d9c66925c349bd644c87dc88e3",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 1083,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "c1bc4c84342cfff056599e550f0500c9e261ba660018321f553a7c9fbf5f149d"
+    },
+    "LICENSE.md": {
+      "bytes": 1341,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "7259ff0f6569c88fdbc1196d7ab386e3ff27968c43aadf251789487ceecfa99c"
+    },
+    "README.md": {
+      "bytes": 6559,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/README.md",
+      "hf_path": "README.md",
+      "sha256": "14504ad29a66152abc7f4bdc65db2a4ba62d074d4d381fcad8b9534e354f61d2"
+    },
+    "SOURCES.json": {
+      "bytes": 957,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "053c968362157b81bca9a8b044ec4620d2be0c8fa930b02f44ff5418fb35a1e4"
+    },
+    "evaluation.json": {
+      "bytes": 1411,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "6d1c729521d85a45de20ba0873f6e0ebdab1ec7d5c0908f484a3fbbf4b146a71"
+    },
+    "extract__meta.json": {
+      "bytes": 1749,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "f94f6feec0428d483665c3bb82f449b81de4a8a59658db6a1f117048c7f48af9"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 7376720,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "3077bbc482a43ca2d465caa6c47633c32f6c9589aa5a4c963da60d036780653f"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 7332887,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "93fc3394070ff5910f4317c0e5bc6b84d8355296bee3319eecde48a89ed4b103"
+    },
+    "extract__public__train.csv": {
+      "bytes": 22617720,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "728c3160a37d901cd0a023ba48b098e2b7332c4f8c46cb90d7666b20c740291e"
+    },
+    "extract__quality.json": {
+      "bytes": 31606,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "4c5ab57162c1853462d4d1598383f2ef7041cc110277514434b678a3ed5f238c"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17654,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "231ad12e4ef8f28863075d4f25bd54d044d2c18c3ffb1fb4bc2722d1048aff87"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 26635,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "3e2a1b2000457e688dbce7bb6d2db5297210f1425b7080971c1e8e886fcc0f96"
+    },
+    "reproduction__construction.json": {
+      "bytes": 32110,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "f4b6da6c420dc9317d1ee60a1e5b260879be44b15f15e7d23b8fd438fa7f4793"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "9cbb5a19f7318ce1cdab73f2ab1c9ba92794755a043b5fff1e1b241a0df5607c"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 19955,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "9898161cda37b8bc592b63d16735445262e146422ac6a971fb8c10f49d375265"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 6405,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 17656,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "d5393a54b3356f05a709330f15051397b40d9ca663924bc2b73b825a0a9d13af"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 25310456,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "8e39f2da758ffca660365768cc912fb4c9425065298e2641ae6d851dbfbec4d4"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-stats19-collision-ksi/releases/download/v-49e5f30e88ed0fb3/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5862658428394517,
+      "Validation calendar_identity brier": 0.184490746429965,
+      "Validation full_model auc": 0.6259561431115049,
+      "Validation full_model brier": 0.17943428442361053,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.18691727663849733
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "stats19-collision-ksi",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "UK Department for Transport (Road safety statistics, STATS19)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-stats19-collision-ksi",
+  "hf_repository": "earino/factory-stats19-collision-ksi",
+  "licenses": {
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Department for Transport, Road Safety Open Data (STATS19), https://www.gov.uk/government/statistical-data-sets/road-safety-open-data",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "UK Open Government Licence v3.0 (OGL)"
+  },
+  "limitations": [
+    "Severity is partly a recording artefact: police forces adopted injury-based severity reporting at different times and slight-injury collisions are under-reported, so part of any 'signal' from police_force, time-of-day or district may reflect recording practice rather than injury risk. DfT publishes severity-adjustment variables, but they are derived from the outcome measurement and are therefore excluded from inputs.",
+    "Predicting severity conditional on a collision having been reported is not the same as predicting collision risk; there is no exposure denominator (traffic volume, vehicle kilometres) in this file.",
+    "The open files omit contributory factors and other sensitive fields, which are the most informative pre-outcome variables and are available only to approved researchers, so the feature set is deliberately environment-and-timing only.",
+    "The 2024 STATS19 specification changed several variables; junction_detail, junction_control and pedestrian_crossing are excluded here for cross-year comparability, and remaining code sets should be checked year-by-year against the data guide before modelling.",
+    "Vehicle-level attributes (vehicle type, manoeuvre) live in a separate vehicle table joined on collision_index and are out of scope for the first single-file release; adding them is an extension, not part of this frozen task.",
+    "2021 is a COVID-distorted traffic year; if drift diagnostics show a break, the frozen fallback is to move the training window to 2022-2023 and keep eval 2024 / holdout 2025.",
+    "The bundle is re-issued annually, so construction must pin the vintage (30 July 2026 update) and record file checksums to keep the frozen split reproducible.",
+    "Training label timing is unverified: the construction knows the 2025 final file appeared on 2026-07-30 but has no ledger showing when each 2021-2023 row and its severity label became available, so the training rows cannot be claimed to be strictly prediction-time information sets.",
+    "Severity is partly a recording artefact: police forces adopted injury-based severity reporting at different times and slight-injury collisions are under-reported, so part of any signal from police_force, time of day or district may reflect recording practice rather than injury risk.",
+    "Predicting severity given that a collision was reported is not the same as predicting collision risk; there is no exposure denominator such as traffic volume or vehicle kilometres in this file.",
+    "The 2024 STATS19 specification changed collision variables: road surface condition lost the oil-or-diesel and mud options, and conditions and carriageway hazards was introduced as a combination of road surface condition, special conditions at site and carriageway hazards, published as carriageway_hazards. special_conditions_at_site is the 2011-format field and is blank for most 2024-2025 rows, so it is not shipped. The publisher supplies the harmonised carriageway_hazards column for every year of the current bundle, but it is read only for per-year missingness diagnostics and is not shipped either, because the frozen feature set excludes condition fields and pre-2024 harmonised values are publisher-supplied rather than an archived original. Per-year blank counts for both fields are reported in the build checks. junction_detail, junction_control and pedestrian_crossing remain excluded for cross-year comparability.",
+    "Vehicle-level attributes live in a separate table joined on collision_index and are out of scope for this single-file release.",
+    "2021 is a COVID-distorted traffic year; the frozen fallback is to move the training window to 2022-2023 and keep eval 2024 and holdout 2025 if drift diagnostics show a break.",
+    "The bundle is re-issued annually, so construction pins the current vintage and records download checksums through fetch to keep the frozen split reproducible.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Given a personal-injury collision already reported to police in Great Britain, will at least one person involved be killed or seriously injured (KSI), rather than slightly injured?",
+      "Population: All collisions in the DfT five-year collision extract with collision_year in 2021-2025, a parsable date and time, and a non-missing collision_severity code in 1, 2 or 3. Rows from other years and rows with unusable timestamps or severity are counted and excluded, never recoded or imputed; eligibility uses only fields present on the record itself.",
+      "Target: collision_severity == 1 (Fatal) or 2 (Serious) -> 1; collision_severity == 3 (Slight) -> 0. Rows with missing or out-of-range severity are dropped, never imputed.",
+      "Prediction time: At the collision, using only road-environment and timing fields recorded on the STATS19 collision return: posted speed limit, lighting, weather, road surface condition, road class, road type, rurality, trunk flag, police force and ONS district, plus hour, weekday and month. No casualty severity, casualty count, vehicle count, adjusted severity, or any site-condition field (legacy or harmonised) is an input.",
+      "Splits: Fixed chronological boundaries: train 2021-01-01 to 2023-12-31, eval 2024-01-01 to 2024-12-31, holdout 2025-01-01 to 2025-12-31. No embargo is required because every feature is same-row and contemporaneous (no lagged, rolling, cumulative or cross-collision features); the split is asserted disjoint at the date level and each collision appears exactly once (key = collision_index, cross-checked with collision_year + collision_ref_no). Boundaries are frozen before any metric is computed.",
+      "Outcome horizon: Final recorded severity for that collision in the STATS19 record (severity may be revised after the event where injury-based reporting is used; the label is the severity in the published final annual file).",
+      "Inputs: speed_limit: Posted speed limit at the collision location in miles per hour; light_conditions: Lighting at the time of the collision: daylight, darkness with lighting, darkness without lighting, or the unknown code; weather_conditions: Weather at the time of the collision: fine, rain, snow, fog and related codes; road_surface_conditions: Road surface state at the time: dry, wet, snow, frost or ice, flood, plus the unknown code; the oil-or-diesel and mud options existed only before the 2024 specification; first_road_class: Class of the first road: motorway, A, B, C or unclassified; road_type: Layout of the carriageway: roundabout, one-way, dual carriageway, single carriageway, slip road; urban_or_rural_area: Whether the collision location is classified urban or rural; trunk_road_flag: Whether the road is part of the strategic trunk network; police_force: Code of the police force area that recorded the collision; local_authority_ons_district: ONS district code of the collision location; hour_of_day: Clock hour from 0 to 23 derived from the collision time; day_of_week: DfT weekday code, 1 Sunday through 7 Saturday; month: Calendar month from 1 to 12 derived from the collision date"
+    ],
+    "title": "STATS19 Collision Ksi"
+  },
+  "publication_commits": {
+    "github": "bfb1eb7870b328eaab4feb461b35227d3d6d641c",
+    "huggingface": "db79452f0769605f0bfa5ff70ecbbfda8e6f6cf1"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "4f534f04643fef5663583d8489bda8db77796166fe8cf1f81496e0008b691076",
+  "release_date": "2027-01-01",
+  "release_schema": "factory-1",
+  "release_tag": "v-49e5f30e88ed0fb3",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "UK Department for Transport (Road safety statistics, STATS19)",
+    "url": "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data"
+  },
+  "splits": {
+    "eval": {
+      "rows": 100927
+    },
+    "holdout": {
+      "rows": 101525
+    },
+    "train": {
+      "rows": 311349
+    }
+  },
+  "summary": "Given a personal-injury collision already reported to police in Great Britain, will at least one person involved be killed or seriously injured (KSI), rather than slightly injured?",
+  "task_type": "binary-classification",
+  "title": "STATS19 Collision Ksi",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-stats19-collision-ksi",
+    "github_release": "https://github.com/earino/factory-stats19-collision-ksi/releases/tag/v-49e5f30e88ed0fb3",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-stats19-collision-ksi",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-stats19-collision-ksi/tree/v-49e5f30e88ed0fb3",
+    "version": "https://earino.github.io/factory-stats19-collision-ksi/versions/v-49e5f30e88ed0fb3/",
+    "website": "https://earino.github.io/factory-stats19-collision-ksi/"
+  }
+}
